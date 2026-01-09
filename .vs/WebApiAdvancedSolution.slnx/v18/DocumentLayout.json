@@ -3,72 +3,12 @@
   "WorkspaceRootPath": "C:\\home work\\WebApiAdvancedSolution\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|c:\\home work\\webapiadvancedsolution\\webapiadvanced\\entities\\auth\\tokenoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|solutionrelative:webapiadvanced\\entities\\auth\\tokenoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|c:\\home work\\webapiadvancedsolution\\webapiadvanced\\dal\\repositories\\abstract\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|solutionrelative:webapiadvanced\\dal\\repositories\\abstract\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|c:\\home work\\webapiadvancedsolution\\webapiadvanced\\controllers\\categorycontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|solutionrelative:webapiadvanced\\controllers\\categorycontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|c:\\home work\\webapiadvancedsolution\\webapiadvanced\\configurationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|solutionrelative:webapiadvanced\\configurationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|c:\\home work\\webapiadvancedsolution\\webapiadvanced\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|solutionrelative:webapiadvanced\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|c:\\home work\\webapiadvancedsolution\\webapiadvanced\\dal\\repositories\\concret\\efcore\\efcategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|solutionrelative:webapiadvanced\\dal\\repositories\\concret\\efcore\\efcategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|c:\\home work\\webapiadvancedsolution\\webapiadvanced\\entities\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|solutionrelative:webapiadvanced\\entities\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|c:\\home work\\webapiadvancedsolution\\webapiadvanced\\dal\\efcore\\webapiadvanceddbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|solutionrelative:webapiadvanced\\dal\\efcore\\webapiadvanceddbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|c:\\home work\\webapiadvancedsolution\\webapiadvanced\\dal\\configurations\\categoryconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|solutionrelative:webapiadvanced\\dal\\configurations\\categoryconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|c:\\home work\\webapiadvancedsolution\\webapiadvanced\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|solutionrelative:webapiadvanced\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|c:\\home work\\webapiadvancedsolution\\webapiadvanced\\controllers\\productcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|solutionrelative:webapiadvanced\\controllers\\productcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|c:\\home work\\webapiadvancedsolution\\webapiadvanced\\entities\\dtos\\productdtos\\getproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|solutionrelative:webapiadvanced\\entities\\dtos\\productdtos\\getproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|c:\\home work\\webapiadvancedsolution\\webapiadvanced\\profiles\\productprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|solutionrelative:webapiadvanced\\profiles\\productprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|c:\\home work\\webapiadvancedsolution\\webapiadvanced\\webapiadvanced.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|solutionrelative:webapiadvanced\\webapiadvanced.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|c:\\home work\\webapiadvancedsolution\\webapiadvanced\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|solutionrelative:webapiadvanced\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|c:\\home work\\webapiadvancedsolution\\webapiadvanced\\entities\\dtos\\authdtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|solutionrelative:webapiadvanced\\entities\\dtos\\authdtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|c:\\home work\\webapiadvancedsolution\\webapiadvanced\\entities\\dtos\\authdtos\\createdauthdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|solutionrelative:webapiadvanced\\entities\\dtos\\authdtos\\createdauthdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|c:\\home work\\webapiadvancedsolution\\webapiadvanced\\entities\\dtos\\authdtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{473C3D7A-8DAD-9D07-526A-2EC19BAE19C8}|WebApiAdvanced\\WebApiAdvanced.csproj|solutionrelative:webapiadvanced\\entities\\dtos\\authdtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -83,215 +23,28 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "TokenOption.cs",
-              "DocumentMoniker": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\Entities\\Auth\\TokenOption.cs",
-              "RelativeDocumentMoniker": "WebApiAdvanced\\Entities\\Auth\\TokenOption.cs",
-              "ToolTip": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\Entities\\Auth\\TokenOption.cs",
-              "RelativeToolTip": "WebApiAdvanced\\Entities\\Auth\\TokenOption.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "ConfigurationService.cs",
+              "DocumentMoniker": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\ConfigurationService.cs",
+              "RelativeDocumentMoniker": "WebApiAdvanced\\ConfigurationService.cs",
+              "ToolTip": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\ConfigurationService.cs",
+              "RelativeToolTip": "WebApiAdvanced\\ConfigurationService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAEwBcAAABfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-07T08:14:03.865Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "BaseEntity.cs",
-              "DocumentMoniker": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\Entities\\Common\\BaseEntity.cs",
-              "RelativeDocumentMoniker": "WebApiAdvanced\\Entities\\Common\\BaseEntity.cs",
-              "ToolTip": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\Entities\\Common\\BaseEntity.cs",
-              "RelativeToolTip": "WebApiAdvanced\\Entities\\Common\\BaseEntity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-07T07:27:49.686Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "WebApiAdvancedDbContext.cs",
-              "DocumentMoniker": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\DAL\\EfCore\\WebApiAdvancedDbContext.cs",
-              "RelativeDocumentMoniker": "WebApiAdvanced\\DAL\\EfCore\\WebApiAdvancedDbContext.cs",
-              "ToolTip": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\DAL\\EfCore\\WebApiAdvancedDbContext.cs",
-              "RelativeToolTip": "WebApiAdvanced\\DAL\\EfCore\\WebApiAdvancedDbContext.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-07T07:27:19.851Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "EfCategoryRepository.cs",
-              "DocumentMoniker": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\DAL\\Repositories\\Concret\\EfCore\\EfCategoryRepository.cs",
-              "RelativeDocumentMoniker": "WebApiAdvanced\\DAL\\Repositories\\Concret\\EfCore\\EfCategoryRepository.cs",
-              "ToolTip": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\DAL\\Repositories\\Concret\\EfCore\\EfCategoryRepository.cs",
-              "RelativeToolTip": "WebApiAdvanced\\DAL\\Repositories\\Concret\\EfCore\\EfCategoryRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAABIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T09:08:26.884Z",
+              "WhenOpened": "2026-01-09T09:27:25.864Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "ICategoryRepository.cs",
-              "DocumentMoniker": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\DAL\\Repositories\\Abstract\\ICategoryRepository.cs",
-              "RelativeDocumentMoniker": "WebApiAdvanced\\DAL\\Repositories\\Abstract\\ICategoryRepository.cs",
-              "ToolTip": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\DAL\\Repositories\\Abstract\\ICategoryRepository.cs",
-              "RelativeToolTip": "WebApiAdvanced\\DAL\\Repositories\\Abstract\\ICategoryRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T08:57:09.837Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "CategoryControllers.cs",
-              "DocumentMoniker": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\Controllers\\CategoryControllers.cs",
-              "RelativeDocumentMoniker": "WebApiAdvanced\\Controllers\\CategoryControllers.cs",
-              "ToolTip": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\Controllers\\CategoryControllers.cs",
-              "RelativeToolTip": "WebApiAdvanced\\Controllers\\CategoryControllers.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAkwCAAAABbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T08:36:56.319Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\Program.cs",
               "RelativeDocumentMoniker": "WebApiAdvanced\\Program.cs",
               "ToolTip": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\Program.cs",
               "RelativeToolTip": "WebApiAdvanced\\Program.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAAADoAAABWAAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACsAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T06:43:30.208Z",
+              "WhenOpened": "2026-01-09T09:24:42.294Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "CategoryConfigurations.cs",
-              "DocumentMoniker": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\DAL\\Configurations\\CategoryConfigurations.cs",
-              "RelativeDocumentMoniker": "WebApiAdvanced\\DAL\\Configurations\\CategoryConfigurations.cs",
-              "ToolTip": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\DAL\\Configurations\\CategoryConfigurations.cs",
-              "RelativeToolTip": "WebApiAdvanced\\DAL\\Configurations\\CategoryConfigurations.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-07T07:27:12.008Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "GetProductDto.cs",
-              "DocumentMoniker": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\Entities\\DTOs\\ProductDTOs\\GetProductDto.cs",
-              "RelativeDocumentMoniker": "WebApiAdvanced\\Entities\\DTOs\\ProductDTOs\\GetProductDto.cs",
-              "ToolTip": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\Entities\\DTOs\\ProductDTOs\\GetProductDto.cs",
-              "RelativeToolTip": "WebApiAdvanced\\Entities\\DTOs\\ProductDTOs\\GetProductDto.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAcAAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T11:01:23.467Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "ProductControllers.cs",
-              "DocumentMoniker": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\Controllers\\ProductControllers.cs",
-              "RelativeDocumentMoniker": "WebApiAdvanced\\Controllers\\ProductControllers.cs",
-              "ToolTip": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\Controllers\\ProductControllers.cs",
-              "RelativeToolTip": "WebApiAdvanced\\Controllers\\ProductControllers.cs",
-              "ViewState": "AgIAAFQAAAAAAAAAAAAmwFgAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T09:31:19.394Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "ProductProfiles.cs",
-              "DocumentMoniker": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\Profiles\\ProductProfiles.cs",
-              "RelativeDocumentMoniker": "WebApiAdvanced\\Profiles\\ProductProfiles.cs",
-              "ToolTip": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\Profiles\\ProductProfiles.cs",
-              "RelativeToolTip": "WebApiAdvanced\\Profiles\\ProductProfiles.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA8AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T11:39:59.374Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "AuthController.cs",
-              "DocumentMoniker": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\Controllers\\AuthController.cs",
-              "RelativeDocumentMoniker": "WebApiAdvanced\\Controllers\\AuthController.cs",
-              "ToolTip": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\Controllers\\AuthController.cs",
-              "RelativeToolTip": "WebApiAdvanced\\Controllers\\AuthController.cs",
-              "ViewState": "AgIAAEcAAAAAAAAAAAAgwFsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-05T19:40:09.711Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "WebApiAdvanced.csproj",
-              "DocumentMoniker": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\WebApiAdvanced.csproj",
-              "RelativeDocumentMoniker": "WebApiAdvanced\\WebApiAdvanced.csproj",
-              "ToolTip": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\WebApiAdvanced.csproj",
-              "RelativeToolTip": "WebApiAdvanced\\WebApiAdvanced.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-01-06T06:49:05.632Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\appsettings.json",
-              "RelativeDocumentMoniker": "WebApiAdvanced\\appsettings.json",
-              "ToolTip": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\appsettings.json",
-              "RelativeToolTip": "WebApiAdvanced\\appsettings.json",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAYwA0AAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-01-05T19:58:41.854Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "LoginDto.cs",
-              "DocumentMoniker": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\Entities\\DTOs\\AuthDTOs\\LoginDto.cs",
-              "RelativeDocumentMoniker": "WebApiAdvanced\\Entities\\DTOs\\AuthDTOs\\LoginDto.cs",
-              "ToolTip": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\Entities\\DTOs\\AuthDTOs\\LoginDto.cs",
-              "RelativeToolTip": "WebApiAdvanced\\Entities\\DTOs\\AuthDTOs\\LoginDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-05T19:44:20.378Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "CreatedAuthDto.cs",
-              "DocumentMoniker": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\Entities\\DTOs\\AuthDTOs\\CreatedAuthDto.cs",
-              "RelativeDocumentMoniker": "WebApiAdvanced\\Entities\\DTOs\\AuthDTOs\\CreatedAuthDto.cs",
-              "ToolTip": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\Entities\\DTOs\\AuthDTOs\\CreatedAuthDto.cs",
-              "RelativeToolTip": "WebApiAdvanced\\Entities\\DTOs\\AuthDTOs\\CreatedAuthDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-05T19:43:46.717Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "RegisterDto.cs",
-              "DocumentMoniker": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\Entities\\DTOs\\AuthDTOs\\RegisterDto.cs",
-              "RelativeDocumentMoniker": "WebApiAdvanced\\Entities\\DTOs\\AuthDTOs\\RegisterDto.cs",
-              "ToolTip": "C:\\home work\\WebApiAdvancedSolution\\WebApiAdvanced\\Entities\\DTOs\\AuthDTOs\\RegisterDto.cs",
-              "RelativeToolTip": "WebApiAdvanced\\Entities\\DTOs\\AuthDTOs\\RegisterDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-05T19:43:48.903Z"
             }
           ]
         }

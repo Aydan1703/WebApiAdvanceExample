@@ -80,7 +80,18 @@
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
-    "Parameters": [],
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "size",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
     "ReturnTypes": [
       {
         "Type": "System.Collections.Generic.List\u00601[[WebApiAdvanced.Entities.DTOs.CategoryDTOs.GetCategoryDto, WebApiAdvanced, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
@@ -310,6 +321,16 @@
         "StatusCode": 200
       }
     ]
+  },
+  {
+    "ContainingType": "WebApiAdvanced.Controllers.ProductControllers",
+    "Method": "GetAllProducts",
+    "RelativePath": "api/ProductControllers/GetAllProducts",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
   },
   {
     "ContainingType": "WebApiAdvanced.Controllers.ProductControllers",
